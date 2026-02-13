@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Will You Be My Valentine?</title>
+<style>
+body{
+background:pink;
+font-family:Arial;
+text-align:center;
+padding:50px;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+margin:10px;
+border:none;
+border-radius:10px;
+background:red;
+color:white;
+cursor:pointer;
+}
+
+.page{
+display:none;
+}
+
+.active{
+display:block;
+}
+</style>
+</head>
+
+<body>
+
+<div id="page1" class="active">
+<h1>Will you be my Valentine? ❤️</h1>
+<button onclick="yes()">Yes</button>
+<button onclick="no()">No</button>
+</div>
+
+<div id="page2" class="page">
+<h1>Yayyyyy ❤️</h1>
+<p>You are the most beautiful thing in my life.
+I love you more than words can explain.</p>
+
+<button onclick="next()">Next</button>
+</div>
+
+<div id="page3" class="page">
+<h1>Our Memories 📸</h1>
+
+<img src="photo1.jpg" width="200"><br>
+<img src="photo2.jpg" width="200"><br>
+
+<button onclick="next2()">Watch Video</button>
+</div>
+
+<div id="page4" class="page">
+<h1>I love you forever ❤️</h1>
+
+<video width="300" controls>
+<source src="video.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<script>
+
+function yes(){
+document.getElementById("page1").classList.remove("active");
+document.getElementById("page2").classList.add("active");
+}
+
+function next(){
+document.getElementById("page2").classList.remove("active");
+document.getElementById("page3").classList.add("active");
+}
+
+function next2(){
+document.getElementById("page3").classList.remove("active");
+document.getElementById("page4").classList.add("active");
+}
+
+function no(){
+alert("Please click yes 🥺❤️");
+}
+
+</script>
+
+</body>
+</html>
